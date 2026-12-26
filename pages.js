@@ -62,7 +62,7 @@ const Page = {
 };
 
 // PageController.Redirect(Page.Development.Bot.Discord.Workspace.Docs.TermsOfService)
-PageController.Redirect("https://highbitentertainment.github.io/development/bot/discord/community/docs/terms-of-service.html")
+PageController.Redirect("https://highbitentertainment.github.io/development/bot/discord/workspace/docs/terms-of-service.html")
 
 
 class PageController 
