@@ -64,7 +64,7 @@ const Page = {
     
 };
 
-PageController.Redirect(Page.Bot.Discord.Workspace.Docs.GetURL(TermsOfService))
+PageController.Redirect(Page.Bot.Discord.Workspace.Docs.TermsOfService)
 
 class PageController 
 {
