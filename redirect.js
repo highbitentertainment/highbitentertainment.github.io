@@ -1,1 +1,1 @@
-window.open("general.html")
+window.open.apply("general.html")
