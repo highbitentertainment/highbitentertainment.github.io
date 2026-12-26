@@ -4,7 +4,7 @@ Main address: ```highbitentertainment.github.io```
 
 ###### API Routes
 
-Главная страница: ```/General.html```
+Главная страница: ```/general.html```
 
 Страница изменений framework: ```/workshop/framework/changelog.html```
 

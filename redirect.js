@@ -1,1 +1,3 @@
-window.open.apply("general.html")
+
+
+window.location.href = "https://example.com/general.html";

@@ -1,0 +1,59 @@
+:root{
+    --font-family-unbounded: "Unbounded", sans-serif;
+    --font-space-grotesk: "Space Grotesk", sans-serif;
+}
+
+/* ==========================================
+   BODY
+   ========================================== */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+
+    background-color: #111111;
+
+    color: #ffffff;
+
+    font-family: var(--font-family-unbounded);
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   HEADER
+   ========================================== */
+
+header{
+
+}
+
+.header-container{
+
+}
+
+.logo-header-container{
+
+}
+
+.navigation-header-container{
+
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+footer{
+    
+}
