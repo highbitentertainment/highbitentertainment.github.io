@@ -1,1 +1,1 @@
-console.log(Document.name)
+document.open("general.html")
