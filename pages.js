@@ -68,5 +68,5 @@ PageController.Redirect(Page.Bot.Discord.Workspace.Docs.GetURL(TermsOfService))
 
 class PageController 
 {
-    Redirect(URI) { window.location.replace() }
+    Redirect(URI) { window.location.replace(URL) }
 }
