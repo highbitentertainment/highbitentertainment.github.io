@@ -61,11 +61,8 @@ const Page = {
     
 };
 
-// PageController.Redirect(Page.Development.Bot.Discord.Workspace.Docs.TermsOfService)
-PageController.Redirect("https://highbitentertainment.github.io/development/bot/discord/workspace/docs/terms-of-service.html")
+Redirect(Page.Development.Bot.Discord.Workspace.Docs.TermsOfService)
+// Redirect("https://highbitentertainment.github.io/development/bot/discord/workspace/docs/terms-of-service.html")
 
 
-class PageController 
-{
-    Redirect(URI) { window.location.replace(URL) }
-}
+function Redirect(URI) { window.location.replace(URI) }
