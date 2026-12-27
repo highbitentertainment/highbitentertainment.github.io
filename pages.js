@@ -1,15 +1,6 @@
+AssignRedirect(Page.Development.Bot.Discord.Workspace.Docs.TermsOfService)
 
-
-// Redirect(Page.Development.Bot.Discord.Workspace.Docs.TermsOfService)
-Redirect()
-// Redirect("https://highbitentertainment.github.io/development/bot/discord/workspace/docs/terms-of-service.html")
-
-//${Page.Base}
-
-function Redirect() { window.location.pathname = `https://highbitentertainment.github.io/development/bot/discord/workspace/docs/terms-of-service.html` }
-
-// https://highbitentertainment.github.io/development/bot/discord/workspace/docs/terms-of-service.html
-
+function AssignRedirect(URI) { window.location.assign = `${Page.Base}${URI}` }
 
 const Page = {
 
