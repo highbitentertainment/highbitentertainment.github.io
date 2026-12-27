@@ -1,3 +1,1 @@
-
-
-window.location.href = "https://example.com/general.html";
+window.location.href = `${Page.Base}/general.html`;
