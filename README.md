@@ -7,6 +7,7 @@
 #### Pages
 | Name             | URI                      |
 |:-----------------|:-------------------------|
+| Redirect         | `/` or `/index.html`     |
 | General          | `/general.html`          |
 | Games            | `/games.html`            |
 | Press Kit        | `/press-kit.html`        |
@@ -25,21 +26,27 @@
 | Download         | `/dev/unity-framework/download/download.html`     |
 
 #### Messenger Bots
-| Name                          | URI                                            |
-|:------------------------------|:-----------------------------------------------|
-| `[DISCORD]` Terms of Service  | `/dev/bot/discord/docs/terms-of-service.html`  |
-| `[DISCORD]` Privacy Policy    | `/dev/bot/discord/docs/privacy-policy.html`    |
-| `[TELEGRAM]` Terms of Service | `/dev/bot/telegram/docs/terms-of-service.html` |
-| `[TELEGRAM]` Privacy Policy   | `/dev/bot/telegram/docs/privacy-policy.html`   |
-| `[MAX]` Terms of Service      | `/dev/bot/max/docs/terms-of-service.html`      |
-| `[MAX]` Privacy Policy        | `/dev/bot/max/docs/privacy-policy.html`        |
+| Name                        | URI                                            |
+|:----------------------------|:-----------------------------------------------|
+| `DISCORD` Terms of Service  | `/dev/bot/discord/docs/terms-of-service.html`  |
+| `DISCORD` Privacy Policy    | `/dev/bot/discord/docs/privacy-policy.html`    |
+| `TELEGRAM` Terms of Service | `/dev/bot/telegram/docs/terms-of-service.html` |
+| `TELEGRAM` Privacy Policy   | `/dev/bot/telegram/docs/privacy-policy.html`   |
+| `MAX` Terms of Service      | `/dev/bot/max/docs/terms-of-service.html`      |
+| `MAX` Privacy Policy        | `/dev/bot/max/docs/privacy-policy.html`        |
 
 #### API
-| Name                  | URI                       |
-|:----------------------|:--------------------------|
-| `[API SERVER]` Ping   | `/api/v1/ping`            |
-| `[API SERVER]` Status | `/api/v1/status`          |
-| `[WORKSPACE]` Games   | `/api/v1/workspace/games` |
+###### API URL: `https://highbitentertainment.github.io/api/v1`
+###### Auth Type: `static API Key`
+|  Format  | Method | Name                                | URI                               | Description                                            |
+|:--------:|:------:|:------------------------------------|:----------------------------------|:-------------------------------------------------------|
+|  `json`  | `GET`  | `API SERVER` Ping                   | `/ping`                           | Пинг API сервера.                                      |
+|  `json`  | `GET`  | `API SERVER` Status                 | `/status`                         | Проверка статуса API сервера и других сервисов.        |
+|  `json`  | `GET`  | `API SERVER` Authorization          | `/auth`                           | Авторизация на API сервере при отправке HTTP запросов. |
+|  `json`  | `GET`  | `WORKSPACE` Games                   | `/workspace/games`                |                                                        |
+|  `json`  | `POST` | `WORKSPACE` Authentication Register | `/workspace/user/auth/register`   |                                                        |
+|  `json`  | `POST` | `WORKSPACE` Authentication Log In   | `/workspace/user/auth/login`      |                                                        |
+|  `json`  | `POST` | `WORKSPACE` Authentication Log Out  | `/workspace/user/auth/logout`     |                                                        |
 
 \
 <kbd>by © HIGHBIT ENTERTAINMENT™ 2027 | All rights reserved.</kbd>
