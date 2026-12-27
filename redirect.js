@@ -1,1 +1,1 @@
-window.location.replace(`${Page.Base}/general.html`);
+window.location.replace(`${Page.Base}${Page.General}`);

@@ -1,16 +1,13 @@
 ##### HIGHBIT ENTERTAINMENT™ | WebSite (temporary)
 
-Main address: ```highbitentertainment.github.io```
+Base URL: ```highbitentertainment.github.io```
 
-###### API Routes
+### API Routes
 
-Главная страница: ```/general.html```
-
-Страница изменений framework: ```/workshop/framework/changelog.html```
-
-Страница документации framework: ```/workshop/framework/documentation.html```
-
-Страница лицензии framework: ```/workshop/framework/licenses.html```
+###### General Page: ```/general.html```
+###### [Unity Framework] Change Log: ```/workshop/framework/changelog.html```
+###### [Unity Framework] Documentation Unity Framework: ```/workshop/framework/documentation.html```
+###### [Unity Framework] Licenses: ```/workshop/framework/licenses.html```
 
 ```
 ======================================
