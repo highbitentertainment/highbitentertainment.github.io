@@ -1,8 +1,8 @@
-AssignRedirect(Page.Development.Bot.Discord.Workspace.Docs.TermsOfService)
+// AssignRedirect(Page.Development.Bot.Discord.Workspace.Docs.TermsOfService)
 
 function AssignRedirect(URI) { window.location.assign = `${Page.Base}${URI}` }
 
-const Page = {
+var Page = {
 
     Base: `https://highbitentertainment.github.io`,
 
